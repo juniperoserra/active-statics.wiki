@@ -11,3 +11,4 @@ Todo:
 * Establish z-layers for different types
 * Generalize reporting
 * Define util.p2a and a2p
+* Vectorize dragAlso
