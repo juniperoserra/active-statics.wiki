@@ -1,6 +1,5 @@
 Todo:
 * Figure out style loading
-* Select graphics lib
 * Set up github page
 * Change private members to _-style
 * Split TPoint into TNode for visible and TPoint for not (TPoint has no "item")
